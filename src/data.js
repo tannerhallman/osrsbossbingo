@@ -6,14 +6,14 @@ export const EVENT_END = Date.UTC(2026, 11, 14, 0, 0, 0)
 export const LINES_TO_WIN = 3
 
 export const BOSSES = {
-  moons:  { name: 'Moons of Peril',     kph: 7, people: 1,  unit: 'full runs/hr', color: '#e2b9b3', note: 'Solo. Every full run rolls all 3 Moons.' },
-  huey:   { name: 'Hueycoatl',          kph: 8, people: 1,  unit: 'kills/hr',     color: '#bfdcb2', note: 'Uniques roll per player, scaled by contribution.' },
-  titans: { name: 'Royal Titans',       kph: 20, people: 1, unit: 'kills/hr',     color: '#efc39b', note: 'Solo = 1/75 per crown. Duo halves it.' },
-  mad:    { name: 'Mad Angel',          kph: 40, people: 1, unit: 'kills/hr',     color: '#f1dc95', note: 'Official Jagex rates.' },
-  bandos: { name: 'General Graardor',   kph: 30, people: 2, unit: 'kills/hr',     color: '#d9c8ac', note: 'One drop per kill, so duoing buys speed, not extra rolls. 1/381 per armour piece, hilt 1/508.' },
-  cg:     { name: 'Corrupted Gauntlet', kph: 5, people: 1,  unit: 'runs/hr',      color: '#bcdbe3', note: 'Corrupted rates (regular Gauntlet is much worse).' },
-  muspah: { name: 'Phantom Muspah',     kph: 15, people: 1, unit: 'kills/hr',     color: '#cfc3e6', note: '' },
-  kbd:    { name: 'King Black Dragon',  kph: 40, people: 1, unit: 'kills/hr',     color: '#c9c4ba', note: '' },
+  moons:  { name: 'Moons of Peril',     kph: 7, people: 1,  unit: 'full runs/hr', color: '#fb7185', note: 'Solo. Every full run rolls all 3 Moons.' },
+  huey:   { name: 'Hueycoatl',          kph: 8, people: 1,  unit: 'kills/hr',     color: '#4ade80', note: 'Uniques roll per player, scaled by contribution.' },
+  titans: { name: 'Royal Titans',       kph: 20, people: 1, unit: 'kills/hr',     color: '#fb923c', note: 'Solo = 1/75 per crown. Duo halves it.' },
+  mad:    { name: 'Mad Angel',          kph: 40, people: 1, unit: 'kills/hr',     color: '#facc15', note: 'Official Jagex rates.' },
+  bandos: { name: 'General Graardor',   kph: 30, people: 2, unit: 'kills/hr',     color: '#d6b98c', note: 'One drop per kill, so duoing buys speed, not extra rolls. 1/381 per armour piece, hilt 1/508.' },
+  cg:     { name: 'Corrupted Gauntlet', kph: 5, people: 1,  unit: 'runs/hr',      color: '#38bdf8', note: 'Corrupted rates (regular Gauntlet is much worse).' },
+  muspah: { name: 'Phantom Muspah',     kph: 15, people: 1, unit: 'kills/hr',     color: '#a78bfa', note: '' },
+  kbd:    { name: 'King Black Dragon',  kph: 40, people: 1, unit: 'kills/hr',     color: '#94a3b8', note: '' },
 }
 
 // Moons of Peril: each Moon defeated = 1/56 chance at one of that Moon's 4 pieces.
